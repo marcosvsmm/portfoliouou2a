@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciências da Natureza 2º Bimestre</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: black;
+            overflow-y: hidden;
+            width: 300%;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            z-index: -1;
+            /* fica atrás de tudo */
+        }
+
+header{
+    position: fixed;
+    width: 90vw;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: 1fr 600px;
+    gap: 10%;
+    z-index: 2;
+    align-items: center;
+
+/*
+    & h1{
+        font-family: 'League Gothic', sans-serif;
+        font-size: 50px;
+        position: relative;
+        left: 30%;
+    }*/
+
+    nav{
+    & ul {
+            display: flex;
+            justify-content: space-around;
+            border: 3px solid white;
+            
+            border-radius: 5px; width: 300px;
+
+            & li {
+                font-size: 22px;
+                position: relative;
+                display: inline-block;
+                padding: 5px;
+                font-family: 'Montserrat', sans-serif;
+                
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    bottom: 4px;
+                    width: 100%;
+                    height: 3px;
+                    background-color: rgb(167, 3, 3);
+                    transform: scaleX(0);
+                    transform-origin: bottom right;
+                    transition: transform 0.5s ease;
+                }
+
+                &:hover::after {
+                    transform: scaleX(1);
+                    transform-origin: bottom left;
+                }
+
+
+            }
+    }
+}
+}
+
+#geral {
+    width: 600px;
+    height: auto;
+}
+
+.foto1 {
+    transition: 0.5s transform ease-in-out;
+}
+.info1 {
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+    opacity: 0;
+
+            background-color: rgb(127, 124, 124);
+            visibility: visible;
+            border-radius: 10px;
+            z-index: 99999;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#geral:hover .foto1{
+transform: translateY(-190px) scale(1.1);
+
+}
+
+#geral:hover .info1{
+            transform: translateY(-110px);
+            opacity: 1;
+
+}
+
+#geral2 {
+    width: 600px;
+    height: auto;
+}
+
+.foto2 {
+    transition: 0.5s transform ease-in-out;
+}
+.info2 {
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+    opacity: 0;
+
+            background-color: rgb(127, 124, 124);
+            visibility: visible;
+            border-radius: 10px;
+            z-index: 99999;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#geral2:hover .foto2{
+transform: translateY(-100px) scale(1.1);
+
+}
+
+#geral2:hover .info2{
+            transform: translateY(-110px);
+            opacity: 1;
+
+}
+       a {
+            color: white;
+            text-decoration: none;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+            <ul>
+                <li><a href="../abamaterias_segundobi_andrew.html" style="z-index: 999;">Home</a></li>
+                <li style="z-index: 999;"><a href="../projetoscode.html">CodeTech</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="particles-js"></div>
+    <img src="../decorations/fundonaturezasegundobi.JPG" class="imagemfundao" style="position: fixed; width:100%; z-index: -1;;opacity: 0.5;">
+
+
+    <div id="geral">
+        <img class="foto1" src="atts/fogueteparamelhorar.jpeg" style="width: 400px;position: absolute;top:43%;left: 33.5%; transition: transform 0.8s ease; border-radius: 10px;">
+        <div class="info1" style="width: 500px; height: 200px;position: absolute;top: 80%;left: 27.7%;">
+            <h2 style="color: white; display: flex; justify-content: center; position: relative; bottom: 30px; font-size: 25px;font-family: 'Montserrat', sans-serif;">Projeto Foguete</h2>
+            <p style="color: rgb(196, 190, 190); display: flex; justify-content: center; position: relative; bottom: 30px; font-size: 22px; text-align: justify; text-indent: 20px;">Seguindo as orientações do professor Lucas, planjemos, projetamos e concluímos o grande projeto destinado ao lançamento de foguetes. Tivemos maior interação com a ciência por trás de todo projeto e aprendemos a superar muitos desafios.</p>
+            <a href="#geral2" style="background-color: rgb(73, 7, 7); color: rgb(218, 218, 218);font-size: 20px; position: absolute; bottom: 40px; left: 435px; width: 100px; display: flex; justify-content: center; border-radius: 10px; backdrop-filter: blur(10px); padding: 5px; font-family: 'Montserrat', sans-serif;">Avançar</a>
+        </div>
+    </div>
+
+
+    <div id="geral2" style="margin-left: 5000px;">
+        <img class="foto2" src="atts/biologiasegundobi_artligtend.jpeg" style="width: 500px; margin-top: 400px; margin-left: -350px;margin-bottom: 200px; transition: transform 0.8s ease; border-radius: 10px;">
+        <div class="info2" style="width: 500px; height: 200px; margin-left: -380px; margin-top: -200px;">
+            <h2 style="color: white; display: flex; justify-content: center; position: relative; bottom: 30px; font-size: 25px;font-family: 'Montserrat', sans-serif;">Articulações, Tendões e Ligamentos</h2>
+            <p style="color: rgb(196, 190, 190); display: flex; justify-content: center; position: relative; bottom: 30px; font-size: 22px; text-align: justify; text-indent: 20px;">Desenvolvemos uma breve apresentação acerca da temática proposta pela professora Fernanda, desenvolvendo não somente o saber do assunto como também a criatividade ao expôr de forma dinâmica todo o conteúdo.</p>
+            <a href="#geral" style="background-color: rgb(73, 7, 7); color: rgb(218, 218, 218);font-size: 20px; position: absolute; bottom: 40px; left: 445px; width: 100px; display: flex; justify-content: center; border-radius: 10px; backdrop-filter: blur(10px); padding: 5px; font-family: 'Montserrat', sans-serif;">Retornar</a>
+        </div>
+    </div>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+    particlesJS("particles-js", {
+        "particles": {
+            "number": { "value": 250 },
+            "size": { "value": 1 },
+            "move": { "speed": 0 },
+            "line_linked": { "enable": false },
+            "opacity": { "value": 0.8, "random": true }
+        }
+    });
+</script>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/img-paginicial/simbol_andrew.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap" rel="stylesheet">
+
+
+
+
+    <title>Andrew Garfield - 2º BIMESTRE</title>
+
+    <style>
+        .botaum1,.botaum2,.botaum3,.botaum4,.botaum5,.botaum6 {
+            width: 230px;
+            height: 52px;
+
+            background: linear-gradient(135deg, #5a0000, #1a0000);
+            color: #eaeaea;
+
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 6px;
+
+            font-size: 14px;
+            font-weight: 600px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+
+            position: absolute;
+            /* 👈 fora do fluxo */
+            bottom: 170px;
+            /* posição em relação ao container */
+            left: 77%;
+            transform: translateX(-50%);
+            /* centraliza horizontalmente */
+            z-index: 10;
+
+            overflow: hidden;
+            cursor: pointer;
+
+            box-shadow:
+                0 15px 30px rgba(0, 0, 0, 0.7),
+                inset 0 0 25px rgba(255, 255, 255, 0.03);
+
+            animation: tension 4s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        .botaum::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background: linear-gradient(120deg,
+                    transparent 30%,
+                    rgba(255, 255, 255, 0.06),
+                    transparent 70%);
+
+            transform: translateX(-100%);
+            animation: sweep 5s infinite;
+        }
+
+        @keyframes tension {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.015);
+            }
+        }
+
+        @keyframes sweep {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            40% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!--Talvez Utiliza Hover para um container-->
+    <header>
+
+        <!--<h1>1º BIMESTRE</h1>-->
+        <nav>
+            <ul>
+                <li><a href="pag_inicial_semanima.html">Home</a></li>
+                <li><a href="projetoscode.html">CodeTech</a></li>
+            </ul>
+
+        </nav>
+
+
+    </header>
+
+    <section class="container">
+
+        <div class="list">
+
+            <div class="item ativo">
+                <div class="spider-img">
+                    <img src="img/abamatérias/1andrewgarfield_fotofundomaterias.jpg" alt="Spider-Man"
+                        style="width:350px; top: -100px;left: 380px; z-index: -2; opacity: 0.7;">
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        Matemática
+                    </h2>
+                    <p class="descrição" style="max-width: 550px;">
+                        "Se você consegue fazer coisas boas para outras pessoas, você tem a obrigação moral de fazer
+                        essas coisas.” <br>- Tio Ben
+                    </p>
+                    <button class="botaum1">Entrar no Multiverso</button>
+
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="spider-img">
+                    <img src="img/abamatérias/2andrewgarfield_fotofundomaterias.jpg" alt="Spider-Man"
+                        style="width: 1350px; top: -230px; right: -400px; opacity: 0.5; z-index: -1;">
+                    <!--EDITAR ESSA IMAGEM NO CANVA-->
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        Linguagens
+                    </h2>
+                    <p class="descrição" style="max-width: 550px; max-height: 70px;">
+                        "Mas segui a vida, tentei continuar sendo o amigo da vizinhança, o Homem-Aranha, porque sei
+                        que é o que ela iria querer." <br>- Peter Parker
+                    </p>
+                    <button class="botaum2" style="bottom: 130px;">Entrar no Multiverso</button>
+                </div>
+            </div>
+            <!--TOM HOLLAND-->
+            <div class="item">
+                <div class="spider-img">
+                    <img src="img/abamatérias/3andrewgarfield_fotofundomaterias.jpg"
+                        style="width:400px; top: -140px; left: 380px; opacity: 0.7;" alt="Spider-Man">
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        Humanas
+                    </h2>
+                    <p class="descrição" style="max-width: 400px; min-height: 70px;">
+                        "Acho que todo mundo esconde uma parte de si. Até das pessoas que ama" <br>- Tia May
+                    </p>
+                    <button class="botaum3">Entrar no Multiverso</button>
+                </div>
+            </div>
+            <!--ANDREW GARFIELD-->
+            <div class="item">
+                <div class="spider-img">
+                    <img src="img/abamatérias/4andrewgarfield_fotofundomaterias.jpg" alt="Spider-Man"
+                        style="position: absolute;  width: 470px; top: -130px; opacity: 0.7; left: 100px">
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        Natureza
+                    </h2>
+                    <p class="descrição" style="max-width: 550px; min-height: 70px;" ;>
+                        “Não é sobre a máscara. É o que está por trás dela que importa.” <br>- Peter Parker
+                    </p>
+                    <button class="botaum4">Entrar no Multiverso</button>
+                </div>
+            </div>
+
+            <!--TOBEY MAGUIRE-->
+            <div class="item">
+                <div class="spider-img">
+                    <img src="img/abamatérias/5andrewgarfield_fotofundomaterias.jpg" alt="Spider-Man"
+                        style="width:400px; top: -160px; left: 300px; opacity: 0.55;">
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        SENAI
+                    </h2>
+                    <p class="descrição" style="max-width: 500px; min-height: 50px;">
+                        “Às vezes, para fazer o que é certo, precisamos abrir mão daquilo que mais queremos.” <br>- Peter
+                        Parker
+                    </p>
+                    <button class="botaum5">Entrar no Multiverso</button>
+                </div>
+            </div>
+
+            <!--VENOM-->
+            <div class="item">
+                <div class="spider-img">
+                    <img src="img/abamatérias/6andrewgarfield_fotofundomaterias.jpg" alt="Spider-Man"
+                        style="position: absolute;  width: 430px; top: -150px; left: 180px; opacity: 0.7;">
+                </div>
+                <div class="conteúdo">
+                    <p class="bmst1">
+                        Andrew Garfield
+                    </p>
+                    <h2>
+                        Proj. Vida
+                    </h2>
+                    <p class="descrição" style="max-width: 560px;">
+                        “A coisa mais importante da vida não é o que você ganha. É o que você faz com o que ganha.” <br>-
+                        Tio Ben
+                    </p>
+                    <button class="botaum6">Entrar no Multiverso</button>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="setas">
+            <button id="prev">
+                <img src="img/arrow.png" alt="Seta">
+            </button>
+            <button id="next">
+                <img src="img/arrow.png" alt="Seta">
+            </button>
+        </div>
+
+
+        <div class="indicadores">
+            <div class="números">01</div>
+            <ul>
+                <li class="ativo"></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+    <script>
+
+        const botao1 = document.querySelector(".botaum1");
+        const botao2 = document.querySelector(".botaum2");
+        const botao3 = document.querySelector(".botaum3");
+        const botao4 = document.querySelector(".botaum4");
+        const botao5 = document.querySelector(".botaum5");
+        const botao6 = document.querySelector(".botaum6");
+
+
+        botao1.addEventListener("click", function () {
+            window.location.href = "andrewg/matematica-andrew.html";
+        });
+        botao2.addEventListener("click", function () {
+            window.location.href = "andrewg/linguagens-andrew.html";
+        });
+        botao3.addEventListener("click", function () {
+            window.location.href = "andrewg/ch-andrew.html";
+        });
+        botao4.addEventListener("click", function () {
+            window.location.href = "andrewg/cn-andrew.html";
+        });
+        botao5.addEventListener("click", function () {
+            window.location.href = "andrewg/senai-andrew.html";
+        });
+        botao6.addEventListener("click", function () {
+            window.location.href = "andrewg/projdvida-andrew.html";
+        });
+    </script>
+</body>
+
+</html>

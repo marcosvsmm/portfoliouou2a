@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PÁGINA INICIAL</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            background-color: black;
+            width: 600vw;
+            overflow-x: visible;
+            overflow-y: hidden;
+
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        /* From Uiverse.io by Thomasfadi */
+
+
+        .cards {
+            display: flex;
+            flex-direction: row;
+            gap: 200px;
+            position: absolute;
+            top: 50%;
+            left: 12.5%;
+        }
+
+
+        .cards .card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            height: 100px;
+            width: 100px;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+            transition: 400ms;
+        }
+
+        .cards .card .tip {
+            font-size: 1em;
+            font-weight: 700;
+        }
+
+        .cards .card .second-text {
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 0;
+
+            animation: aparecerNomes 0.9s ease forwards;
+            animation-delay: 4s;
+        }
+
+        .cards .card:hover {
+            transform: scale(1.2, 1.2);
+        }
+
+        .cards:hover>.card:not(:hover) {
+            filter: blur(10px);
+            transform: scale(0.9, 0.9);
+        }
+
+        /* From Uiverse.io by Thomasfadi */
+
+        @keyframes aparecerNomes {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            color: white;
+            font-size: 600px;
+            animation: aparecert 5s forwards;
+            width: 6000px;
+            position: absolute;
+            top: 10%;
+
+        }
+
+        @keyframes aparecert {
+            from {
+                opacity: 1;
+                translate: 300vw 0;
+            }
+
+            to {
+                opacity: 0;
+                translate: -400vw 0;
+            }
+        }
+
+
+        #tobey {
+            width: 320px;
+            height: 470px;
+            position: relative;
+            top: 8%
+        }
+
+        #andrew {
+            width: 350px;
+            height: 400px;
+
+        }
+
+        #tom {
+            width: 170px;
+            height: 240px;
+
+        }
+
+        #hardy {
+            width: 200px;
+            height: 250px;
+        }
+
+        #titulo {
+            animation: titulo 0.2s ease-in forwards;
+            animation-delay: 5s;
+            opacity: 0;
+            width: 550px;
+            position: absolute;
+            bottom: 380px;
+            left: 400px;
+        }
+
+        @keyframes titulo {
+            from {
+                transform: scale(3);
+                opacity: 1;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .secao {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 1s ease;
+        }
+
+        .secao.ativo {
+            opacity: 1;
+            transition: opacity 1s ease;
+            pointer-events: all;
+        }
+
+
+        #videofundotom {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        #videofundotom.ativo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            object-fit: cover;
+            z-index: 9997;
+            opacity: 0;
+            animation: aparecerV 2s forwards;
+            animation-delay: 10s;
+
+        }
+
+        @keyframes aparecerV {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 0.5;
+                visibility: visible;
+            }
+        }
+
+        #videofundoandrew {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        #videofundoandrew.ativo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            object-fit: cover;
+            z-index: 9997;
+            opacity: 0;
+            animation: aparecerV 2s forwards;
+            animation-delay: 17s;
+
+        }
+
+        @keyframes aparecerV {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 0.5;
+                visibility: visible;
+            }
+        }
+
+        #videofundotobey {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        #videofundotobey.ativo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            object-fit: cover;
+            z-index: 9997;
+            opacity: 0;
+            animation: aparecerV 2s forwards;
+            animation-delay: 17s;
+
+        }
+
+        @keyframes aparecerV {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 0.5;
+                visibility: visible;
+            }
+        }
+
+
+
+        .simbol1 {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .simbol1.ativo {
+            position: absolute;
+            left: 38.5%;
+            top: 24%;
+            width: 330px;
+            height: 480px;
+            z-index: 10000;
+            opacity: 0;
+            animation: aparecerSimbolTobey 5s forwards;
+            animation-delay: 1s;
+            visibility: visible;
+            transition: transform 0.8s ease;
+            z-index: 9999;
+
+        }
+
+
+        /*pra mecher com o hover eu vou ter que criar um wrapper, pq o timing da animação impede o efeito*/
+
+
+        @keyframes aparecerSimbolTobey {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .second-text-Tobey {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .second-text-Tobey.ativo {
+            font-weight: 400;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 0;
+            visibility: visible;
+            animation: aparecernomeTobeyM 0.9s ease forwards;
+            animation-delay: 5s;
+            z-index: 9999;
+
+        }
+
+        /*
+        .second-text-Tom.ativo::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.5s ease-in-out;
+            
+        }
+
+        .second-text-Tom.ativo:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }*/
+
+        @keyframes aparecernomeTobeyM {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .assinaturatobey {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .assinaturatobey.ativo {
+            opacity: 0;
+            visibility: visible;
+            animation: aparecerAssinaturaTobey 0.9s ease forwards;
+            animation-delay: 6s;
+            z-index: 9999;
+
+        }
+
+        @keyframes aparecerAssinaturaTobey {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .overlaytobey {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 9998;
+        }
+
+        .overlaytobey.ativo {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .abatobey {
+            opacity: 0;
+            visibility: hidden;
+
+        }
+
+        .abatobey.ativo {
+            background-color: rgb(127, 124, 124);
+            width: 35%;
+            height: 40%;
+            opacity: 1;
+            visibility: visible;
+            position: absolute;
+            left: 31%;
+            top: 37.3%;
+            border-radius: 10px;
+            z-index: 99999;
+            animation: aparecerABATOBEY 0.5s ease forwards;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            border-radius: 14px;
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+
+
+        }
+
+        @keyframes aparecerABATOBEY {
+            from {
+                opacity: 0;
+                transform: scale(10%);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(100%);
+            }
+        }
+
+        .adjetivotobey {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .adjetivotobey.ativo {
+            visibility: visible;
+            animation: aparecerADJtobey 0.5s ease forwards;
+            animation-delay: 6.5s;
+        }
+
+        @keyframes aparecerADJtobey {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+
+
+        .simbol2 {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .simbol2.ativo {
+            position: absolute;
+            left: 40.5%;
+            top: 35%;
+            width: 270px;
+            height: 310px;
+            z-index: 10000;
+            opacity: 0;
+            animation: aparecerSimbolAndrew 5s forwards;
+            animation-delay: 1s;
+            visibility: visible;
+            transition: transform 0.8s ease;
+            z-index: 9999;
+
+
+        }
+
+
+
+
+        /*pra mecher com o hover eu vou ter que criar um wrapper, pq o timing da animação impede o efeito*/
+
+
+        @keyframes aparecerSimbolAndrew {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .second-text-Andrew {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .second-text-Andrew.ativo {
+            font-weight: 400;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 0;
+            visibility: visible;
+            animation: aparecernomeAndrewG 0.9s ease forwards;
+            animation-delay: 5s;
+            z-index: 9999;
+
+
+        }
+
+        /*
+        .second-text-Tom.ativo::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.5s ease-in-out;
+            
+        }
+
+        .second-text-Tom.ativo:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }*/
+
+        @keyframes aparecernomeAndrewG {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .assinaturaandrew {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .assinaturaandrew.ativo {
+            opacity: 0;
+            visibility: visible;
+            animation: aparecerAssinaturaAndrew 0.9s ease forwards;
+            animation-delay: 6s;
+            z-index: 9999;
+
+        }
+
+        @keyframes aparecerAssinaturaAndrew {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .overlayandrew {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 9998;
+        }
+
+        .overlayandrew.ativo {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .abaandrew {
+            opacity: 0;
+            visibility: hidden;
+
+        }
+
+        .abaandrew.ativo {
+            background-color: rgb(127, 124, 124);
+            width: 35%;
+            height: 40%;
+            opacity: 1;
+            visibility: visible;
+            position: absolute;
+            left: 31%;
+            top: 37.3%;
+            border-radius: 10px;
+            z-index: 99999;
+            animation: aparecerABAANDREW 0.5s ease forwards;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            border-radius: 14px;
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+
+
+        }
+
+        @keyframes aparecerABAANDREW {
+            from {
+                opacity: 0;
+                transform: scale(10%);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(100%);
+            }
+        }
+
+        .adjetivoandrew {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .adjetivoandrew.ativo {
+            visibility: visible;
+            animation: aparecerADJandrew 0.5s ease forwards;
+            animation-delay: 6.5s;
+        }
+
+        @keyframes aparecerADJandrew {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+        .simbol3 {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .simbol3.ativo {
+            position: absolute;
+            left: 44%;
+            top: 35%;
+            width: 170px;
+            height: 240px;
+            z-index: 10000;
+            opacity: 0;
+            animation: aparecerSimbolTom 5s forwards;
+            animation-delay: 1s;
+            visibility: visible;
+            transition: transform 0.8s ease;
+            z-index: 9999;
+
+
+        }
+
+
+
+
+        /*pra mecher com o hover eu vou ter que criar um wrapper, pq o timing da animação impede o efeito*/
+
+
+        @keyframes aparecerSimbolTom {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .second-text-Tom {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .second-text-Tom.ativo {
+            font-weight: 600;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 0;
+            visibility: visible;
+            animation: aparecernomeTomH 0.9s ease forwards;
+            animation-delay: 10s;
+            z-index: 9999;
+
+
+        }
+
+        /*
+        .second-text-Tom.ativo::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.5s ease-in-out;
+            
+        }
+
+        .second-text-Tom.ativo:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }*/
+
+        @keyframes aparecernomeTomH {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .assinaturatom {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .assinaturatom.ativo {
+            opacity: 0;
+            visibility: visible;
+            animation: aparecerAssinaturaTom 0.9s ease forwards;
+            animation-delay: 11s;
+            z-index: 9999;
+
+        }
+
+        @keyframes aparecerAssinaturaTom {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .overlaytom {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 9998;
+        }
+
+        .overlaytom.ativo {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .abatom {
+            opacity: 0;
+            visibility: hidden;
+
+        }
+
+        .abatom.ativo {
+            background-color: rgb(127, 124, 124);
+            width: 35%;
+            height: 40%;
+            opacity: 1;
+            visibility: visible;
+            position: absolute;
+            left: 31%;
+            top: 37.3%;
+            border-radius: 10px;
+            z-index: 99999;
+            animation: aparecerABATOM 0.5s ease forwards;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            border-radius: 14px;
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+
+
+        }
+
+        @keyframes aparecerABATOM {
+            from {
+                opacity: 0;
+                transform: scale(10%);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(100%);
+            }
+        }
+
+
+        .adjetivotom {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .adjetivotom.ativo {
+            visibility: visible;
+            animation: aparecerADJtom 0.5s ease forwards;
+            animation-delay: 11.5s;
+        }
+
+        @keyframes aparecerADJtom {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #videofundohardy {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        #videofundohardy.ativo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            object-fit: cover;
+            z-index: 9997;
+            opacity: 0;
+            animation: aparecerV 2s forwards;
+            animation-delay: 17s;
+
+        }
+
+        @keyframes aparecerV {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 0.5;
+                visibility: visible;
+            }
+        }
+
+
+
+        .simbol4 {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .simbol4.ativo {
+            position: absolute;
+            left: 43%;
+            top: 35.5%;
+            width: 200px;
+            height: 250px;
+            z-index: 10000;
+            opacity: 0;
+            animation: aparecerSimbolHardy 5s forwards;
+            animation-delay: 1s;
+            visibility: visible;
+            transition: transform 0.8s ease;
+            z-index: 9999;
+
+        }
+
+
+        /*pra mecher com o hover eu vou ter que criar um wrapper, pq o timing da animação impede o efeito*/
+
+
+        @keyframes aparecerSimbolHardy {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .second-text-Hardy {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .second-text-Hardy.ativo {
+            font-weight: 400;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 0;
+            visibility: visible;
+            animation: aparecernomeTomH 0.9s ease forwards;
+            animation-delay: 5s;
+            z-index: 9999;
+
+        }
+
+        /*
+        .second-text-Tom.ativo::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            transform: scaleX(0);
+            transform-origin: bottom right;
+            transition: transform 0.5s ease-in-out;
+            
+        }
+
+        .second-text-Tom.ativo:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }*/
+
+        @keyframes aparecernomeTomH {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .assinaturahardy {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .assinaturahardy.ativo {
+            opacity: 0;
+            visibility: visible;
+            animation: aparecerAssinaturaHardy 0.9s ease forwards;
+            animation-delay: 6s;
+            z-index: 9999;
+
+        }
+
+        @keyframes aparecerAssinaturaHardy {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .overlayhardy {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 9998;
+        }
+
+        .overlayhardy.ativo {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .abahardy {
+            opacity: 0;
+            visibility: hidden;
+
+        }
+
+        .abahardy.ativo {
+            background-color: rgb(127, 124, 124);
+            width: 35%;
+            height: 40%;
+            opacity: 1;
+            visibility: visible;
+            position: absolute;
+            left: 31%;
+            top: 37.3%;
+            border-radius: 10px;
+            z-index: 99999;
+            animation: aparecerABAHARDY 0.5s ease forwards;
+            background: rgba(20, 20, 20, 0.72);
+            backdrop-filter: blur(8px);
+            border-radius: 14px;
+            padding: 28px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+
+
+        }
+
+        @keyframes aparecerABAHARDY {
+            from {
+                opacity: 0;
+                transform: scale(10%);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(100%);
+            }
+        }
+
+        .adjetivohardy {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .adjetivohardy.ativo {
+            visibility: visible;
+            animation: aparecerADJhardy 0.5s ease forwards;
+            animation-delay: 6.5s;
+        }
+
+        @keyframes aparecerADJhardy {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+
+
+
+        .seta2 {
+            transform: rotate(90deg);
+        }
+
+        .seta2_1 {
+            transform: rotate(-90deg)
+        }
+
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            z-index: -1;
+            /* fica atrás de tudo */
+        }
+
+
+
+        .homiaranhasobreeu {
+            transition: 0.5s transform ease-in-out;
+        }
+
+        .homiaranhasobreeu2 {
+            transition: 0.5s transform ease-in-out;
+        }
+
+        .info2:hover .homiaranhasobreeu {
+            transform: translateX(-280px);
+        }
+
+        .info1:hover .homiaranhasobreeu2 {
+            transform: translateX(-60px);
+        }
+
+        .fundosobreme {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+            opacity: 0;
+        }
+
+        .fundosobreme2 {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+            opacity: 0;
+        }
+
+        .info2:hover .fundosobreme {
+            transform: translateX(110px);
+            opacity: 1;
+        }
+
+        .info1:hover .fundosobreme2 {
+            transform: translateX(-120px);
+            opacity: 1;
+        }
+
+        .fundosobreme3 {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+            opacity: 0;
+        }
+
+        .homiaranhasobreeu3 {
+            transition: 0.5s transform ease-in-out;
+        }
+
+        .info3:hover .fundosobreme3{
+            transform: translateX(-40px);
+            opacity: 1;
+        }
+        .info3:hover .homiaranhasobreeu3{
+            transform: translateX(-130px);
+        }
+
+                .fundosobreme4 {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease;
+            opacity: 0;
+        }
+
+        .homiaranhasobreeu4 {
+            transition: 0.5s transform ease-in-out;
+        }
+
+        .info4:hover .fundosobreme4{
+            transform: translateX(-40px);
+            opacity: 1;
+        }
+        .info4:hover .homiaranhasobreeu4{
+            transform: translateX(-130px);
+        }
+
+        #sobreeu {
+    display: flex;
+    scroll-behavior: smooth;
+}
+       
+.fotominha {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.info1:hover .fotominha {
+    opacity: 1;
+}
+
+.fotominha2 {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.info2:hover .fotominha2 {
+    opacity: 1;
+}
+
+.fotominha3 {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.info3:hover .fotominha3 {
+    opacity: 1;
+}
+
+.fotominha4 {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.info4:hover .fotominha4 {
+    opacity: 1;
+}
+
+    </style>
+</head>
+
+<body>
+
+
+
+    <!--SEÇÃO BIMESTRES-->
+
+    <section class="container">
+
+        <div class="list">
+            <!--Música-->
+            <audio id="song">
+                <source src="song/spidermansong-paginicial.mp3">
+            </audio>
+
+            <!--O que aparece na página sem a pessoa nem rolar a página, se ela rolar, o conteúdo exposto ficará FORA do list!! -->
+
+            <!--Vendo PRIMEIRO como mudar a classe das seções (FEITO), em SEGUNDO as transições/efeitos/decorações (FEITO)-->
+
+            <div class="secao ativo" id="secaoativada">
+                <h1>HOMEM-ARANHA</h1>
+                <img id="titulo" src="img/img-paginicial/nowayhome_titulo.png">
+                <img src="img/img-paginicial/arrow2.png"
+                    style="width: 25px; position: absolute; top:91.5%; left: 49.38%;" class="seta2">
+
+                <a href="#sobreeu"
+                    style="position: absolute; top:90%; left: 48.5%; width: 50px;height: 50px;opacity: 0; cursor:pointer;z-index: 999"></a>
+
+
+
+                <!-- From Uiverse.io by Thomasfadi -->
+                <div class="cards">
+
+
+                    <div class="card red">
+                        <button style="background: none; border: none; cursor: pointer;"><img id="tobey" class="tip"
+                                src="img/img-paginicial/simbol_tobey.png"></button>
+                        <h2 class="second-text"
+                            style="font-family: 'Montserrat', sans-serif; position: relative; bottom: 40%;">MAGUIRE</h2>
+                    </div>
+                    <div class="card blue">
+                        <button style="background: none; border: none; cursor: pointer;"><img id="andrew" class="tip"
+                                src="img/img-paginicial/simbol_andrew.png"></button>
+                        <h2 class="second-text"
+                            style="font-family: 'Montserrat', sans-serif; position: relative; bottom:5px;">ANDREW</h2>
+                    </div>
+                    <div class="card green">
+                        <button id="tombotao" style="background: none; border: none; cursor: pointer;"><img id="tom"
+                                class="tip" src="img/img-paginicial/simbol_tomholland.png"></button>
+                        <h2 class="second-text"
+                            style="font-family: 'Montserrat', sans-serif; position: relative; top:75px;">HOLLAND</h2>
+                    </div>
+                    <div class="card yellow">
+                        <button style="background: none; border: none; cursor: pointer;"><img id="hardy" class="tip"
+                                src="img/img-paginicial/simbol_venombrock.png"></button>
+                        <h2 class="second-text"
+                            style="font-family: 'Montserrat', sans-serif; position: relative; top:70px;">HARDY</h2>
+                    </div>
+                </div>
+            </div>
+            <!-- From Uiverse.io by Thomasfadi -->
+
+
+
+            <div class="secao"> <!--secao ativo-->
+                <div class="overlaytobey"></div>
+
+                <audio id="songTobey" loop>
+                    <source src="song/tobeymusic_abaprincipal.mp3">
+                </audio>
+
+                <video id="videofundotobey" autoplay muted loop playsinline>
+                    <source src="videos/fundo_tobey.mp4" type="video/mp4">
+                </video>
+
+                <a href="abamaterias_primeirobi_tobey.html"><img id="tobeysimbol" class="simbol1"
+                        src="img/img-paginicial/simbol_tobey.png"></a>
+
+
+                <h2 class="second-text-Tobey"
+                    style="font-family: 'Montserrat', sans-serif; position: absolute; top:150px; left: 40.5%; z-index: 9997;">
+                    TOBEY MAGUIRE</h2>
+                <button class="botaoinformacaotobey"
+                    style="position: absolute; left: 41%; top: 140px; width: 270px; height: 50px; opacity: 0; cursor: pointer;z-index: 9998"></button>
+
+
+                <img class="assinaturatobey" src="img/img-paginicial/assinatura_tobey.png"
+                    style="position: absolute; top:470px; left: 38%; z-index: 9997; width: 360px;">
+
+
+
+                <!-- informações de tobey maguire -->
+
+                <div class="abatobey">
+                    <h2
+                        style="display: flex; justify-content: center; margin: 3px;     font-family: 'Montserrat', sans-serif;font-size: 1.6rem;font-weight: 700;letter-spacing: 0.18em;text-transform: uppercase;color: #ffffff;margin-bottom: 14px;">
+                        TOBEY MAGUIRE</h2>
+                    <p
+                        style="font-family: 'Montserrat',sans-serif;font-size: 0.95rem;font-weight: 400;line-height: 1.6;color: rgba(255, 255, 255, 0.78); text-align: justify;">
+                        Tobey Maguire interpretou o Homem-Aranha na trilogia dirigida por Sam Raimi (2002–2007),
+                        apresentando uma versão mais clássica e fiel à essência original de Peter Parker. Seu personagem
+                        é marcado pela timidez, simplicidade e forte senso de responsabilidade.
+                        <br><br>
+                        Esse Homem-Aranha se destaca pelo conflito constante entre a vida pessoal e o dever de ser
+                        herói, mostrando o peso dos sacrifícios e das escolhas difíceis. A abordagem mais madura e
+                        dramática consolidou a base emocional do personagem no cinema e definiu o Homem-Aranha para toda
+                        uma geração.
+                    </p>
+                </div>
+
+                <h2 style="position: absolute;top:84%;left: 29%; color: white; font-size: 5rem; font-family: 'Metropolis', 'Montserrat', sans-serif; font-weight: 10;letter-spacing: 0.32em;z-index: 9999; text-transform: uppercase;"
+                    class="adjetivotobey">
+                    ULTIMATE</h2>
+
+            </div>
+
+            <div class="secao"> <!--secao ativo-->
+                <div class="overlayandrew"></div>
+
+                <audio id="songAndrew" loop>
+                    <source src="song/andrewmusic_abaprincipal.mp3">
+                </audio>
+
+                <video id="videofundoandrew" autoplay muted loop playsinline>
+                    <source src="videos/fundo_andrew(sem corte).mp4" type="video/mp4">
+                </video>
+
+                <a href="abamaterias_segundobi_andrew.html"><img id="andrewsimbol" class="simbol2"
+                        src="img/img-paginicial/simbol_andrew.png"></a>
+
+
+                <h2 class="second-text-Andrew"
+                    style="font-family: 'Montserrat', sans-serif; position: absolute; top:180px; left: 39%; z-index: 9997;">
+                    ANDREW GARFIELD</h2>
+                <button class="botaoinformacaoandrew"
+                    style="position: absolute; left: 39%; top: 170px; width: 320px; height: 50px; opacity: 0; cursor: pointer;z-index: 9998;"></button>
+
+
+                <img class="assinaturaandrew" src="img/img-paginicial/assinatura_andrew.png"
+                    style="position: absolute; top:510px; left: 40%; z-index: 9997; width: 300px;">
+
+
+
+                <!-- informações de andrew garfield -->
+
+                <div class="abaandrew">
+                    <h2
+                        style="display: flex; justify-content: center; margin: 3px;     font-family: 'Montserrat', sans-serif;font-size: 1.6rem;font-weight: 700;letter-spacing: 0.18em;text-transform: uppercase;color: #ffffff;margin-bottom: 14px;">
+                        ANDREW GARFIELD</h2>
+                    <p
+                        style="    font-family: 'Montserrat',sans-serif;font-size: 0.95rem;font-weight: 400;line-height: 1.6;color: rgba(255, 255, 255, 0.78);text-align: justify;">
+Andrew Garfield interpretou o Homem-Aranha em O Espetacular Homem-Aranha (2012) e sua sequência (2014), trazendo uma versão mais emocional de Peter Parker. Seu personagem é inteligente, sensível e marcado por conflitos internos.
+                        <br> <br>
+Esse Homem-Aranha se destaca pelo impacto das perdas e pela forma intensa como Peter lida com culpa, amor e responsabilidade. Ao longo da história, essas experiências influenciam suas escolhas e contribuem para o amadurecimento do herói.
+                    </p>
+                </div>
+
+                <h2 style="position: absolute;top:84%;left: 30.5%; color: white; font-size: 5rem; font-family: 'Metropolis', 'Montserrat', sans-serif; font-weight: 10;letter-spacing: 0.32em;z-index: 9999; text-transform: uppercase;"
+                    class="adjetivoandrew">
+                    AMAZING</h2>
+
+            </div>
+
+            <div class="secao"> <!--secao ativo-->
+
+                <div class="overlaytom"></div>
+
+                <audio id="songTom" loop>
+                    <source src="song/tommusic_abaprincipal.mp3">
+                </audio>
+
+                <video id="videofundotom" autoplay muted loop playsinline>
+                    <source src="videos/fundo_holland.mp4" type="video/mp4">
+                </video>
+
+                <a href="abamaterias_terceirobi_tomholland.html"><img id="tomsimbol" class="simbol3"
+                        src="img/img-paginicial/simbol_tomholland.png"></a>
+
+
+                <h2 class="second-text-Tom"
+                    style="font-family: 'Montserrat', sans-serif; position: absolute; top:180px; left: 41%; z-index: 9997;">
+                    TOM HOLLAND</h2>
+                <button class="botaoinformacaotom"
+                    style="position: absolute; left: 41%; top: 170px; width: 270px; height: 50px; opacity: 0; cursor: pointer;z-index: 9998"></button>
+
+
+                <img class="assinaturatom" src="img/img-paginicial/assinatura_tom.png"
+                    style="position: absolute; top:480px; left: 32%; z-index: 9997; width: 500px;">
+
+                <!-- informações de tom holland -->
+
+                <div class="abatom">
+                    <h2
+                        style="display: flex; justify-content: center; margin: 3px;     font-family: 'Montserrat', sans-serif;font-size: 1.6rem;font-weight: 700;letter-spacing: 0.18em;text-transform: uppercase;color: #ffffff;margin-bottom: 14px;">
+                        TOM HOLLAND</h2>
+                    <p
+                        style="    font-family: 'Montserrat',sans-serif;font-size: 0.95rem;font-weight: 400;line-height: 1.6;color: rgba(255, 255, 255, 0.78);text-align: justify;">
+                        Tom Holland interpretou o Homem-Aranha no Universo Cinematográfico da Marvel, apresentando uma
+                        versão mais jovem e realista de Peter Parker. Sua atuação destaca o lado humano do herói,
+                        equilibrando vida escolar, emoções e responsabilidades.
+                        <br><br>
+                        Esse Homem-Aranha se diferencia por estar em constante aprendizado, errando, amadurecendo e
+                        entendendo o peso de suas escolhas, reforçando a essência do personagem e sua importância dentro
+                        do MCU.
+                    </p>
+                </div>
+
+                <h2 style="position: absolute;top:84%;left: 30.5%; color: white; font-size: 5rem; font-family: 'Metropolis', 'Montserrat', sans-serif; font-weight: 10;letter-spacing: 0.32em;z-index: 9999; text-transform: uppercase;"
+                    class="adjetivotom">
+                    AVENGER</h2>
+            </div>
+
+            <div class="secao"> <!--secao ativo-->
+                <div class="overlayhardy"></div>
+
+                <audio id="songHardy" loop>
+                    <source src="song/hardymusic_abaprincipal.mp3">
+                </audio>
+
+                <video id="videofundohardy" autoplay muted loop playsinline>
+                    <source src="videos/fundo_hardy.mp4" type="video/mp4">
+                </video>
+
+                <a href="abamaterias_quartobi_hardy.html"><img id="hardysimbol" class="simbol4"
+                        src="img/img-paginicial/simbol_venombrock.png"></a>
+
+
+                <h2 class="second-text-Hardy"
+                    style="font-family: 'Montserrat', sans-serif; position: absolute; top:150px; left: 43%; z-index: 9997;">
+                    TOM HARDY</h2>
+                <button class="botaoinformacaohardy"
+                    style="position: absolute; left: 41%; top: 130px; width: 270px; height: 50px; opacity: 0; cursor: pointer;z-index: 9998;"></button>
+
+
+                <img class="assinaturahardy" src="img/img-paginicial/assinatura_tomhardy.png"
+                    style="position: absolute; top:520px; left: 42%; z-index: 9997; width: 230px;">
+
+
+
+                <!-- informações de tobey maguire -->
+
+                <div class="abahardy">
+                    <h2
+                        style="display: flex; justify-content: center; margin: 3px;     font-family: 'Montserrat', sans-serif;font-size: 1.6rem;font-weight: 700;letter-spacing: 0.18em;text-transform: uppercase;color: #ffffff;margin-bottom: 14px;">
+                        TOM HARDY</h2>
+                    <p
+                        style="font-family: 'Montserrat',sans-serif;font-size: 0.95rem;font-weight: 400;line-height: 1.6;color: rgba(255, 255, 255, 0.78);text-align: justify;">
+                        Tom Hardy interpretou Eddie Brock nos filmes Venom, trazendo uma versão mais sombria e
+                        irreverente do personagem. Sua atuação destaca a dualidade entre Eddie e o simbionte, marcada
+                        por conflitos internos e humor ácido.
+                        <br><br>
+                        Esse Venom se diferencia por agir como um anti-herói, explorando temas como identidade, controle
+                        e o lado obscuro do personagem, o que o torna uma figura única no universo da Marvel.
+                    </p>
+                </div>
+
+                <h2 style="position: absolute;top:84%;left: 37%; color: white; font-size: 5rem; font-family: 'Metropolis', 'Montserrat', sans-serif; font-weight: 10;letter-spacing: 0.32em;z-index: 9999; text-transform: uppercase;"
+                    class="adjetivohardy">
+                    ALIEN</h2>
+
+            </div>
+
+        </div>
+
+    </section class="secao"> <!--secao ativo-->
+
+    <!--<img src="img/img-paginicial/teia_miranha.png" style="position: absolute; bottom:-20%; left: 17%; width: 1000px; z-index: 1;">-->
+
+    <!--SEÇÃO PROJETOS (talvez dentro da primeira seção?)-->
+    <section id="sobreeu">
+        <div id="particles-js"></div>
+
+
+                <img src="img/img-paginicial/arrow2.png" style="width: 25px; position: absolute; left: 50%; top: 590%;"
+            class="seta2_1">
+        <a href="#secaoativada"
+            style="position: absolute; top: 586.5%;left: 48.5%; width: 50px;height: 50px;opacity: 0; cursor:pointer; z-index: 999;"></a>
+
+        <div class="info1" id="info10" style="margin-left: 30px;">
+            <img src="img/sobreeu/fotoquarta_sobreeu.JPG"
+                style="position: relative; top: 100px;left: 100px; width: 630px; height: auto; z-index: 2;"
+                class="homiaranhasobreeu2">
+            <img src="img/sobreeu/euefamilia.JPG" style="width: 725px;position: absolute; top: 4592px;left: -10px;z-index: 999;" class="fotominha">
+            <img src="img/sobreeu/sobremim_fundoparasobremim.JPG"
+                style="position: relative; top: 100px;left: 130px; width: 600px; height: auto;" class="fundosobreme2">
+
+            <a href="#info20"
+                style="position: absolute; top: 4770px; left: 1165px;z-index: 10; font-size: 50px; opacity: 0;"><img src="img/sobreeu/seta-direita-de-linha-reta-fina.png" style="width: 80px; background-color: white;">
+            </a>
+        </div>
+
+        <div class="info2" id="info20" style="margin-left: 1400px;">
+                <img src="img/sobreeu/fotoprimeiro_sobreeu.JPG"
+                    style="position: absolute; top: 4500px; left: 1650px; width: 630px; height: auto; z-index: 2;"
+                    class="homiaranhasobreeu">
+                <img src="img/sobreeu/eupequenoia.JPG" style="width: 715px;position: absolute; top: 4500px;left: 1310px;z-index: 999;" class="fotominha2 ">
+                <img src="img/sobreeu/qualidadeseconquistas_fundoparasobremim.JPG"
+                    style="position: absolute; top: 4500px;left: 1900px; width: 600px; height: auto;"
+                    class="fundosobreme">
+
+            <a href="#info30"
+                style="position: absolute; top: 4880px; left: 2130px;z-index: 10; font-size: 50px; opacity: 0;"><img src="img/sobreeu/seta-direita-de-linha-reta-fina.png" style="width: 80px; background-color: white;">
+            </a>
+        </div>
+
+
+        <div class="info3" id="info30" style="margin-left: 1740px;">
+                <img src="img/sobreeu/fototerceiro_sobreeu.png"
+                    style="position: absolute; top: 4500px;left: 3300px; width: 630px; height: auto; z-index: 2;"
+                    class="homiaranhasobreeu3">
+                <img src="img/sobreeu/eulindao.JPG" style="width: 760px;position: absolute; top: 4506px;left: 3070px;z-index: 999;" class="fotominha3">
+                <img src="img/sobreeu/objetivos_fundoparasobremim.JPG"
+                    style="position: absolute; top: 4500px; left: 3830px; width: 600px; height: auto;"
+                    class="fundosobreme3">
+            <a href="#info10"
+                style="position: absolute; top: 4820px; left: 4200px;z-index: 10; font-size: 50px; opacity: 0;"><img src="img/sobreeu/seta-direita-de-linha-reta-fina.png" style="width: 80px; background-color: white;">
+            </a>
+        </div>
+<!--
+        <div class="info4" id="info40" style="margin-left: 1800px;">
+                <img src="img/sobreeu/fotosegundo_sobreeu.JPG"
+                    style="position: absolute; top: 4500px;left: 5000px; width: 630px; height: auto; z-index: 2;"
+                    class="homiaranhasobreeu4">
+                <img src="img/sobreeu/eucomamigo.JPG" style="width: 730px;position: absolute; top: 4502px;left: 4880px;z-index: 999;" class="fotominha4">
+                <img src="img/sobreeu/myhistoria_fundoparasobremim.JPG"
+                    style="position: absolute; top: 4500px; left: 5580px; width: 600px; height: auto;"
+                    class="fundosobreme4">
+
+            <a href="#info10"
+                style="position: absolute; top: 4630px; left: 5955px;z-index: 10; font-size: 50px; opacity: 0;"><img src="img/sobreeu/seta-direita-de-linha-reta-fina.png" style="width: 80px; background-color: white;">
+            </a>
+        </div>-->
+    </section>
+        <!--
+<div class="segundasinfo">
+    <img src="img/sobreeu/primeiraft_sobremim.png" style="position: absolute; top: 504%;left: 15.5%; width: 700px; height: auto;" class="homiaranhasobreeu2">
+    <img src="img/sobreeu/fundosobreeu.png" style="position: absolute; top: 504%;left: 40%; width: 700px; height: auto;" class="fundosobreme2">
+</div>
+-->
+    </div>
+
+
+
+    <!--TRANSIÇÃO DE "PÁGINAS"
+
+Sai todos os elementos das seções anteriores e entra a nova seção
+Seção a depender de qual Homem Aranha o usuário escolher
+Vou fazer com SECTIONS
+
+-->
+
+</body>
+
+<script>
+    /*Música*/
+
+    const song = document.getElementById('song');
+    let musicaIniciada = false;
+
+
+    document.addEventListener('click', () => {
+        if (!musicaIniciada) {
+            song.play();
+            musicaIniciada = true;
+        }
+    });
+
+
+    document.querySelectorAll('button').forEach(botao => {
+        botao.addEventListener('click', (e) => {
+            e.stopPropagation();
+            song.pause();
+            song.currentTime = 0;
+        });
+    });
+
+
+
+
+    /*TRANSIÇÃO DE "PÁGINAS"*/
+
+    let tobey_button = document.getElementById('tobey')
+    let andrew_button = document.getElementById('andrew')
+    let tom_button = document.getElementById('tom')
+    let hardy_button = document.getElementById('hardy')
+    let arrow = document.getAnimations('transicao-teia')
+
+    let container = document.querySelector('.container')
+
+
+    function mostrarSecao(indice) {
+        let sections = container.querySelectorAll('.list .secao')
+
+        sections.forEach(secao => {
+            secao.classList.remove('ativo')
+        })
+
+        /*forEach - para cada seção do teu programa
+        é basicamento o for tlg, soq mai melhorkkkk*/
+
+        sections[indice].classList.add('ativo')
+    }
+
+    tobey_button.onclick = () => {
+        mostrarSecao(1) // seção do Maguire
+    }
+
+    andrew_button.onclick = () => {
+        mostrarSecao(2) // seção do Maguire
+    }
+
+    tom_button.onclick = () => {
+        mostrarSecao(3) // seção do Maguire
+    }
+
+    hardy_button.onclick = () => {
+        mostrarSecao(4) // seção do Maguire
+    }
+
+    arrow.onclick = () => {
+        mostrarSecao(5)
+    }
+
+    /*Animação dos elementos TOBEY SECAO1*/
+
+    const videoTobey = document.getElementById('videofundotobey')
+    tobey_button.addEventListener("click", () => {
+        videoTobey.classList.add("ativo")
+    })
+
+    const simbolTobey = document.getElementById("tobeysimbol")
+    tobey_button.addEventListener("click", () => {
+        simbolTobey.classList.add("ativo")
+    })
+
+    const assinaturaTobey = document.querySelector('.assinaturatobey');
+    tobey_button.addEventListener("click", () => {
+        assinaturaTobey.classList.add("ativo")
+    })
+
+    const secondtextTobey = document.querySelector(".second-text-Tobey");
+    tobey_button.addEventListener("click", () => {
+        secondtextTobey.classList.add("ativo")
+    })
+
+    const adjetivotby = document.querySelector('.adjetivotobey');
+    tobey_button.addEventListener("click", () => {
+        adjetivotby.classList.add("ativo")
+    })
+
+    /*ABA INFORMAÇÕES TOBEY*/
+    const botaoinformacaoTobey = document.querySelector(".botaoinformacaotobey");
+    const informacaoTobey = document.querySelector('.abatobey')
+    const overlayTobey = document.querySelector(".overlaytobey");
+    botaoinformacaoTobey.addEventListener("click", () => {
+        informacaoTobey.classList.add("ativo");
+        overlayTobey.classList.add("ativo");
+    })
+
+    overlayTobey.addEventListener("click", () => {
+        informacaoTobey.classList.remove("ativo");
+        overlayTobey.classList.remove("ativo");
+    });
+
+
+    /*Música Tobey*/
+
+
+    const songTobey = document.getElementById('songTobey');
+    let musicaTobeyIniciada = false;
+
+    tobey_button.addEventListener('click', () => {
+        if (!musicaTobeyIniciada) {
+            songTobey.play();
+            musicaTobeyIniciada = true;
+        }
+    });
+
+    /*o do tobey acaba aqui*/
+
+
+    /*Animação dos elementos ANDREW SECAO2*/
+
+    const videoAndrew = document.getElementById('videofundoandrew')
+    andrew_button.addEventListener("click", () => {
+        videoAndrew.classList.add("ativo")
+    })
+
+    const simbolAndrew = document.getElementById("andrewsimbol")
+    andrew_button.addEventListener("click", () => {
+        simbolAndrew.classList.add("ativo")
+    })
+
+    const assinaturaAndrew = document.querySelector('.assinaturaandrew');
+    andrew_button.addEventListener("click", () => {
+        assinaturaAndrew.classList.add("ativo")
+    })
+
+    const secondtextAndrew = document.querySelector(".second-text-Andrew");
+    andrew_button.addEventListener("click", () => {
+        secondtextAndrew.classList.add("ativo")
+    })
+
+    /*ABA INFORMAÇÕES ANDREW*/
+    const botaoinformacaoAndrew = document.querySelector(".botaoinformacaoandrew");
+    const informacaoAndrew = document.querySelector('.abaandrew')
+    const overlayAndrew = document.querySelector(".overlayandrew");
+    botaoinformacaoAndrew.addEventListener("click", () => {
+        informacaoAndrew.classList.add("ativo");
+        overlayAndrew.classList.add("ativo");
+    })
+
+    overlayAndrew.addEventListener("click", () => {
+        informacaoAndrew.classList.remove("ativo");
+        overlayAndrew.classList.remove("ativo");
+    });
+
+    const adjetivoadr = document.querySelector('.adjetivoandrew');
+    andrew_button.addEventListener("click", () => {
+        adjetivoadr.classList.add("ativo")
+    })
+
+    /*Música Andrew*/
+
+
+    const songAndrew = document.getElementById('songAndrew');
+    let musicaAndrewIniciada = false;
+
+    andrew_button.addEventListener('click', () => {
+        if (!musicaAndrewIniciada) {
+            songAndrew.play();
+            musicaAndrewIniciada = true;
+        }
+    });
+
+    /*Animação dos elementos TOM SECAO3*/
+
+    const videoTom = document.getElementById('videofundotom')
+    tom_button.addEventListener("click", () => {
+        videoTom.classList.add("ativo")
+    })
+
+    const simbolTom = document.getElementById("tomsimbol")
+    tom_button.addEventListener("click", () => {
+        simbolTom.classList.add("ativo")
+    })
+
+    const assinaturaTom = document.querySelector('.assinaturatom');
+    tom_button.addEventListener("click", () => {
+        assinaturaTom.classList.add("ativo")
+    })
+
+    const secondtextTom = document.querySelector(".second-text-Tom");
+    tom_button.addEventListener("click", () => {
+        secondtextTom.classList.add("ativo")
+    })
+    /*ABA INFORMAÇÕES TOM*/
+    const botaoinformacaoTom = document.querySelector(".botaoinformacaotom");
+    const informacaoTom = document.querySelector('.abatom')
+    const overlayTom = document.querySelector(".overlaytom");
+    botaoinformacaoTom.addEventListener("click", () => {
+        informacaoTom.classList.add("ativo");
+        overlayTom.classList.add("ativo");
+    })
+
+    overlayTom.addEventListener("click", () => {
+        informacaoTom.classList.remove("ativo");
+        overlayTom.classList.remove("ativo");
+    });
+
+    const adjetivotom = document.querySelector('.adjetivotom');
+    tom_button.addEventListener("click", () => {
+        adjetivotom.classList.add("ativo")
+    })
+
+    const songTom = document.getElementById('songTom');
+    let musicaTomIniciada = false;
+
+
+    tom_button.addEventListener('click', () => {
+        if (!musicaTomIniciada) {
+            songTom.play();
+            musicaIniciada = true;
+        }
+    });
+
+    /*Animação dos elementos HARDY SECAO4*/
+
+    const videoHardy = document.getElementById('videofundohardy')
+    hardy_button.addEventListener("click", () => {
+        videoHardy.classList.add("ativo")
+    })
+
+    const simbolHardy = document.getElementById("hardysimbol")
+    hardy_button.addEventListener("click", () => {
+        simbolHardy.classList.add("ativo")
+    })
+
+    const assinaturaHardy = document.querySelector('.assinaturahardy');
+    hardy_button.addEventListener("click", () => {
+        assinaturaHardy.classList.add("ativo")
+    })
+
+    const secondtextHardy = document.querySelector(".second-text-Hardy");
+    hardy_button.addEventListener("click", () => {
+        secondtextHardy.classList.add("ativo")
+    })
+
+    /*ABA INFORMAÇÕES HARDY*/
+    const botaoinformacaoHardy = document.querySelector(".botaoinformacaohardy");
+    const informacaoHardy = document.querySelector('.abahardy')
+    const overlayHardy = document.querySelector(".overlayhardy");
+    botaoinformacaoHardy.addEventListener("click", () => {
+        informacaoHardy.classList.add("ativo");
+        overlayHardy.classList.add("ativo");
+    })
+
+    overlayHardy.addEventListener("click", () => {
+        informacaoHardy.classList.remove("ativo");
+        overlayHardy.classList.remove("ativo");
+    });
+
+    const adjetivohrd = document.querySelector('.adjetivohardy');
+    hardy_button.addEventListener("click", () => {
+        adjetivohrd.classList.add("ativo")
+    })
+
+    /*Música Hardy*/
+
+
+    const songHardy = document.getElementById('songHardy');
+    let musicaHardyIniciada = false;
+
+    hardy_button.addEventListener('click', () => {
+        if (!musicaHardyIniciada) {
+            songHardy.play();
+            musicaHardyIniciada = true;
+        }
+    });
+
+
+    /*ABA SOBRE MIM*/
+
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+    particlesJS("particles-js", {
+        "particles": {
+            "number": { "value": 250 },
+            "size": { "value": 1 },
+            "move": { "speed": 0 },
+            "line_linked": { "enable": false },
+            "opacity": { "value": 0.8, "random": true }
+        }
+    });
+</script>
+
+</html>
